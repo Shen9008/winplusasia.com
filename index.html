@@ -25,7 +25,7 @@
     <meta name="author" content="Fazal Abbas">
     <link rel="canonical" href="https://winplusasia.com/">
     <!-- SEO: LCP hero preload -->
-    <link rel="preload" as="image" href="images/webp/hero-home.webp">
+    <link rel="preload" as="image" href="/images/webp/hero-home.webp" fetchpriority="high">
     <link rel="icon" href="images/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,7 +33,7 @@
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Source+Sans+3:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="css/style.css?v=20260614">
-    <link rel="stylesheet" href="css/pro-max.css?v=20260919">
+    <link rel="stylesheet" href="css/pro-max.css?v=20261213b">
 
     <meta property="og:title" content="WinPlus Casino Asia — 2,800+ Slots &amp; Live Tables | Play Now">
     <meta property="og:description"
@@ -112,10 +112,50 @@
                 },
                 "datePublished": "2024-06-01",
                 "dateModified": "2026-08-31",
-                "reviewedBy": {
-                    "@type": "Person",
-                    "@id": "https://winplusasia.com/#author-fazal", "name": "Fazal Abbas", "jobTitle": "Online Casino Reviewer & Digital Content Writer", "url": "https://winplusasia.com/about-us", "sameAs": ["https://winplusasia.com/about-us", "https://winplusasia.com/editorial-policy"]
-                }
+                "reviewedBy": { "@id": "https://winplusasia.com/#author-fazal" },
+                "author": { "@id": "https://winplusasia.com/#author-fazal" }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://winplusasia.com/#author-fazal",
+                "name": "Fazal Abbas",
+                "jobTitle": "Online Casino Reviewer & Digital Content Writer",
+                "url": "https://winplusasia.com/about-us",
+                "worksFor": { "@id": "https://winplusasia.com/#organization" },
+                "sameAs": ["https://winplusasia.com/about-us", "https://winplusasia.com/editorial-policy"]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://winplusasia.com/#editor-adrian",
+                "name": "Adrian Yong",
+                "jobTitle": "Casino Operations Editor",
+                "url": "https://winplusasia.com/about-us",
+                "worksFor": { "@id": "https://winplusasia.com/#organization" },
+                "sameAs": ["https://winplusasia.com/about-us", "https://winplusasia.com/editorial-policy"]
+            },
+            {
+                "@type": "Review",
+                "@id": "https://winplusasia.com/#review-winplus",
+                "itemReviewed": {
+                    "@type": "Organization",
+                    "name": "WinPlus",
+                    "url": "https://winplusasia.com/"
+                },
+                "author": { "@id": "https://winplusasia.com/#author-fazal" },
+                "reviewBody": "Independent WinPlus Asia review of slots, live casino, sportsbook, payments and safer-play tools for Southeast Asian players. Licence OGL/2024/1262/0493 (Curaçao Gaming Authority).",
+                "datePublished": "2024-06-01",
+                "dateModified": "2026-08-31"
+            },
+            {
+                "@type": "FAQPage",
+                "@id": "https://winplusasia.com/#faq",
+                "mainEntity": [
+                    { "@type": "Question", "name": "How do I register a WinPlus account?", "acceptedAnswer": { "@type": "Answer", "text": "Open the WinPlus lobby from winplusasia.com, choose Sign up, enter email or mobile, confirm the verification code, complete profile basics, and enable 2FA under Account → Security before your first deposit." } },
+                    { "@type": "Question", "name": "Which Asian payment methods does WinPlus support?", "acceptedAnswer": { "@type": "Answer", "text": "WinPlus supports local bank transfer with QR or instant-pay, regional e-wallets such as Help2Pay and EeziePay, Skrill, Neteller, Visa and Mastercard, and USDT, BTC or ETH where permitted. Live limits appear in the cashier before you confirm." } },
+                    { "@type": "Question", "name": "How fast are WinPlus withdrawals after KYC?", "acceptedAnswer": { "@type": "Answer", "text": "Most verified WinPlus cash-outs settle under 24 hours. E-wallets and crypto are usually fastest; bank cards often clear in one to three business days depending on your bank." } },
+                    { "@type": "Question", "name": "Can I play WinPlus on mobile without an app?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. WinPlus runs as responsive HTML5 in Safari and Chrome. Add to Home Screen for a PWA shortcut with the same cashier, bonuses and live streams — no mandatory app-store download." } },
+                    { "@type": "Question", "name": "What responsible play limits does WinPlus offer?", "acceptedAnswer": { "@type": "Answer", "text": "Set deposit, loss and session limits, reality checks, cool-off periods and self-exclusion from Account → Responsible play. Free confidential help is available from BeGambleAware, GamCare, Gambling Therapy and NCPG." } }
+                ]
             }
         ]
     }
@@ -175,26 +215,28 @@
                 </div>
 
                 <div class="hero__visual reveal reveal--scale">
-                    <img class="hero__img" src="images/webp/hero-home.webp" width="960" height="540"
-                        alt="WinPlus Casino Asia — slots, live dealer tables and sports betting lobby" loading="eager" decoding="async" />
+                    <img class="hero__img" src="/images/webp/hero-home.webp" width="960" height="540"
+                        alt="WinPlus Casino Asia — slots, live dealer tables and sports betting lobby" fetchpriority="high" loading="eager" decoding="async" />
                 </div>
             </div>
         </section>
 
         <div class="trust-marquee" aria-hidden="true">
             <div class="trust-marquee__track">
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 2,800+ WinPlus games</span>
+                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 2,800+ <a href="/products" title="WinPlus games">WinPlus games</a></span>
                 <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 320+ live dealer tables</span>
                 <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Certified RNG · eCOGRA &amp; GLI</span>
                 <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Cash-outs under 24h</span>
                 <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 24/7 live chat support</span>
                 <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Pragmatic Play · Evolution · PG Soft</span>
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 2,800+ WinPlus games</span>
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 320+ live dealer tables</span>
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Certified RNG · eCOGRA &amp; GLI</span>
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Cash-outs under 24h</span>
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 24/7 live chat support</span>
-                <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Pragmatic Play · Evolution · PG Soft</span>
+                <span class="trust-marquee__clone" aria-hidden="true">
+                    <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 2,800+ <a href="/products" title="WinPlus games">WinPlus games</a></span>
+                    <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 320+ live dealer tables</span>
+                    <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Certified RNG · eCOGRA &amp; GLI</span>
+                    <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Cash-outs under 24h</span>
+                    <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> 24/7 live chat support</span>
+                    <span class="trust-marquee__item"><span class="trust-marquee__dot"></span> Pragmatic Play · Evolution · PG Soft</span>
+                </span>
             </div>
         </div>
 
@@ -249,8 +291,40 @@
 
         <section class="section section--muted section--tight" id="hub-facts" aria-labelledby="facts-figures-heading">
             <div class="container">
-                <div class="facts-panel card-surface" data-wp-facts-panel>
-                    <p class="facts-panel__loading" role="status">Loading catalogue snapshot&#8230;</p>
+                <div class="facts-panel card-surface" id="home-facts-panel">
+                    <header class="facts-panel__head">
+                        <h2 id="facts-figures-heading" class="facts-panel__title">WinPlus catalogue &amp; trust snapshot</h2>
+                        <p class="facts-panel__sub">What is inside the WinPlus lobby today — games, studios, payments, and the licence &amp; testing partners behind the cashier.</p>
+                    </header>
+                    <div class="facts-metric-grid">
+                        <div class="facts-metric"><span class="facts-metric__value">2,800+</span><span class="facts-metric__label">Total games</span></div>
+                        <div class="facts-metric"><span class="facts-metric__value">60+</span><span class="facts-metric__label">Game providers</span></div>
+                        <div class="facts-metric"><span class="facts-metric__value">180+</span><span class="facts-metric__label">Jackpot &amp; progressive titles</span></div>
+                        <div class="facts-metric"><span class="facts-metric__value">120+</span><span class="facts-metric__label">RNG table games</span></div>
+                        <div class="facts-metric"><span class="facts-metric__value">320+</span><span class="facts-metric__label">Live casino tables</span></div>
+                        <div class="facts-metric"><span class="facts-metric__value">85+</span><span class="facts-metric__label">Fishing &amp; hunter-style slots</span></div>
+                    </div>
+                    <div class="facts-trust">
+                        <dl class="facts-trust__dl">
+                            <dt class="facts-trust__dt">WinPlus licensing partner</dt>
+                            <dd class="facts-trust__dd">WinPlus holds licence <strong>OGL/2024/1262/0493</strong> issued by the <a href="https://www.gamingcuracao.com/" rel="noopener noreferrer">Cura&ccedil;ao Gaming Authority (CGA)</a>. Verify status anytime on the <a href="https://www.gamingcuracao.com/" rel="noopener noreferrer">CGA public register</a>.</dd>
+                            <dt class="facts-trust__dt">Independent fairness testing</dt>
+                            <dd class="facts-trust__dd">
+                                <ul class="facts-trust__list">
+                                    <li><a href="https://gaminglabs.com" rel="noopener noreferrer">Gaming Laboratories International (GLI)</a></li>
+                                    <li><a href="https://www.ecogra.org" rel="noopener noreferrer">eCOGRA</a></li>
+                                    <li>iTech Labs</li>
+                                    <li>BMM Testlabs</li>
+                                </ul>
+                            </dd>
+                            <dt class="facts-trust__dt">Payments &amp; KYC</dt>
+                            <dd class="facts-trust__dd">Local bank QR, Help2Pay, EeziePay, Skrill, Neteller, cards, and crypto where permitted. Complete ID verification early — mismatched payment names are the most common withdrawal delay.</dd>
+                            <dt class="facts-trust__dt">Withdrawal speed</dt>
+                            <dd class="facts-trust__dd">Most cash-outs settle <strong>under 24 hours</strong> after KYC. E-wallets and crypto are fastest; cards typically clear in 1–3 business days.</dd>
+                            <dt class="facts-trust__dt">Mobile &amp; PWA</dt>
+                            <dd class="facts-trust__dd">Responsive HTML5 on iOS Safari and Android Chrome with optional Add to Home Screen — full cashier, bonuses and live streams without a mandatory app download.</dd>
+                        </dl>
+                    </div>
                 </div>
             </div>
         </section>
@@ -289,7 +363,7 @@
                     <article class="game-chip" data-category="slots">
                         <div class="game-chip__thumb game-chip__thumb--banner game-chip__thumb--slots"><img
                                 src="images/webp/cards/gates-of-olympus.webp" alt="Gates of Olympus preview" width="640"
-                                height="220" fetchpriority="high" decoding="async" sizes="(max-width: 559px) 100vw, 25vw" />
+                                height="220" loading="lazy" decoding="async" sizes="(max-width: 559px) 100vw, 25vw" />
                         </div>
                         <div class="game-chip__body">
                             <h3 class="game-chip__name">Gates of Olympus</h3>
@@ -299,7 +373,7 @@
                     <article class="game-chip" data-category="slots">
                         <div class="game-chip__thumb game-chip__thumb--banner game-chip__thumb--slots"><img
                                 src="images/webp/cards/sweet-bonanza.webp" alt="Sweet Bonanza preview" width="640"
-                                height="220" fetchpriority="high" decoding="async" sizes="(max-width: 559px) 100vw, 25vw" />
+                                height="220" loading="lazy" decoding="async" sizes="(max-width: 559px) 100vw, 25vw" />
                         </div>
                         <div class="game-chip__body">
                             <h3 class="game-chip__name">Sweet Bonanza</h3>
@@ -309,7 +383,7 @@
                     <article class="game-chip" data-category="slots">
                         <div class="game-chip__thumb game-chip__thumb--banner game-chip__thumb--slots"><img
                                 src="images/webp/cards/book-of-dead.webp" alt="Book of Dead preview" width="640"
-                                height="220" fetchpriority="high" decoding="async" sizes="(max-width: 559px) 100vw, 25vw" />
+                                height="220" loading="lazy" decoding="async" sizes="(max-width: 559px) 100vw, 25vw" />
                         </div>
                         <div class="game-chip__body">
                             <h3 class="game-chip__name">Book of Dead</h3>
@@ -319,7 +393,7 @@
                     <article class="game-chip" data-category="live">
                         <div class="game-chip__thumb game-chip__thumb--banner game-chip__thumb--live"><img
                                 src="images/webp/cards/lightning-roulette.webp" alt="Lightning Roulette preview"
-                                width="640" height="220" fetchpriority="high" decoding="async"
+                                width="640" height="220" loading="lazy" decoding="async"
                                 sizes="(max-width: 559px) 100vw, 25vw" /></div>
                         <div class="game-chip__body">
                             <h3 class="game-chip__name">Lightning Roulette</h3>
@@ -476,7 +550,7 @@
                             <li class="player-list__item"><span class="player-list__mark">5</span><span
                                     class="player-list__text"><strong>Studios you trust</strong> — Pragmatic Play, Evolution, PG Soft, NetEnt, Play'n GO, Hacksaw, Nolimit City and 50+ more.</span></li>
                             <li class="player-list__item"><span class="player-list__mark">6</span><span
-                                    class="player-list__text"><strong>Plain-English bonus terms</strong> — every WinPlus promo card spells out wagering, max bet, expiry and game weighting before you opt in.</span></li>
+                                    class="player-list__text"><strong>Plain-English <a href="/promotions" title="bonus terms">bonus terms</a></strong> — every WinPlus promo card spells out wagering, max bet, expiry and game weighting before you opt in.</span></li>
                             <li class="player-list__item"><span class="player-list__mark">7</span><span
                                     class="player-list__text"><strong>Fast, traceable withdrawals</strong> — most WinPlus cash-outs settle in under 24 hours; status updates appear in your transaction log in real time.</span></li>
                         </ol>
@@ -540,27 +614,27 @@
                     <ul class="logo-strip" aria-label="Featured game studios">
                         <li class="logo-strip__item">
                             <img class="logo-strip__img"
-                                src="https://www.pragmaticplay.com/wp-content/themes/gp-theme-basic/libs/dist/images/PP-white-logo.svg"
-                                alt="Pragmatic Play" width="140" height="36" loading="lazy" decoding="async" />
+                                src="/images/studios/pragmatic-play.svg"
+                                alt="Pragmatic Play game studio logo" width="140" height="36" loading="lazy" decoding="async" />
                         </li>
                         <li class="logo-strip__item">
                             <img class="logo-strip__img"
-                                src="https://www.evolution.com/wp-content/themes/evolution-wp/assets/img/evolution_logo.svg"
-                                alt="Evolution" width="140" height="36" loading="lazy" decoding="async" />
+                                src="/images/studios/evolution.svg"
+                                alt="Evolution live casino studio logo" width="140" height="28" loading="lazy" decoding="async" />
                         </li>
                         <li class="logo-strip__item">
                             <img class="logo-strip__img logo-strip__img--png"
-                                src="https://upload.wikimedia.org/wikipedia/commons/9/96/Pgsoft.png" alt="PG Soft"
+                                src="/images/studios/pg-soft.webp" alt="PG Soft slot studio logo"
                                 width="120" height="40" loading="lazy" decoding="async" />
                         </li>
                         <li class="logo-strip__item">
                             <img class="logo-strip__img"
-                                src="https://fan-cdn.nolimitcity.com/Netent_Logo_11_b97847f5b8.svg" alt="NetEnt"
+                                src="/images/studios/netent.svg" alt="NetEnt slot studio logo"
                                 width="120" height="36" loading="lazy" decoding="async" />
                         </li>
                         <li class="logo-strip__item">
                             <img class="logo-strip__img"
-                                src="https://fan-cdn.nolimitcity.com/Btg_Logo_13_8c03d418bb.svg" alt="Big Time Gaming"
+                                src="/images/studios/btg.svg" alt="Big Time Gaming Megaways studio logo"
                                 width="120" height="36" loading="lazy" decoding="async" />
                         </li>
                         <li class="logo-strip__item logo-strip__item--more" aria-hidden="true"><span
@@ -616,6 +690,39 @@
                 </div>
             </div>
         </section>
+
+        <section class="section section--tight" id="home-faq" aria-labelledby="home-faq-heading">
+            <div class="container reveal">
+                <header class="section-head section-head--center">
+                    <p class="section-kicker">Help before you deposit</p>
+                    <h2 id="home-faq-heading" class="section-head__title">Frequently asked questions</h2>
+                    <p class="section-head__sub">Straight answers on registration, payments, withdrawals, mobile play and safer-play tools. More detail lives in our <a href="/help-center">Help centre</a>.</p>
+                </header>
+                <div class="faq-list" style="max-width:48rem;margin:1.5rem auto 0">
+                    <details class="faq-item" open>
+                        <summary>How do I register a WinPlus account?</summary>
+                        <p>Tap <strong>Play now</strong> to open the WinPlus lobby, choose <strong>Sign up</strong>, enter email or mobile, confirm the verification code, and complete your profile. Turn on <strong>2FA</strong> under Account → Security before your first deposit. Step-by-step screenshots are on <a href="/help-center">Help centre</a>.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Which Asian payment methods does WinPlus accept?</summary>
+                        <p>WinPlus supports <strong>local bank transfer</strong> (QR and instant-pay), <strong>Help2Pay</strong>, <strong>EeziePay</strong>, Skrill, Neteller, Visa/Mastercard, and <strong>USDT / BTC / ETH</strong> where your country allows. Minimums and rails are listed live in the cashier — never trust cached figures from third-party pages.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How fast are WinPlus withdrawals after KYC?</summary>
+                        <p>Most verified cash-outs settle in <strong>under 24 hours</strong>. E-wallets and crypto are usually fastest; bank cards often need one to three business days. Upload clear ID and use the same name on your payment method to avoid unnecessary security holds. See <a href="/blog/withdrawal-processing-and-verification-explained-for-winplusasia">withdrawal verification guide</a>.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Do I need a WinPlus app or can I play in the browser?</summary>
+                        <p>You can play entirely in <strong>Safari or Chrome</strong>. Use <strong>Add to Home Screen</strong> on iOS or Android for a PWA shortcut that opens the same HTML5 lobby — slots, live dealer streams and sports — without a mandatory app-store install.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>What <a href="/responsible-gaming" title="responsible play">responsible play</a> limits can I set on WinPlus?</summary>
+                        <p>From <strong>Account → <a href="/responsible-gaming" title="responsible play">Responsible play</a></strong> set deposit, loss and session limits, reality checks, cool-off periods, or self-exclusion. Free confidential help: <a href="https://www.begambleaware.org" rel="noopener noreferrer">BeGambleAware</a>, <a href="https://www.gamcare.org.uk" rel="noopener noreferrer">GamCare</a>, <a href="https://www.gamblingtherapy.org" rel="noopener noreferrer">Gambling Therapy</a>, <a href="https://www.ncpgambling.org" rel="noopener noreferrer">NCPG</a>. Full walk-through on <a href="/responsible-gaming">Responsible play</a>.</p>
+                    </details>
+                </div>
+                <p class="page-meta" style="text-align:center;margin-top:1.25rem">Reviewed by <a href="/about-us">Fazal Abbas</a> · <a href="/editorial-policy">Editorial standards</a> · Last updated <time datetime="2026-08-31">31 August 2026</time></p>
+            </div>
+        </section>
         <!-- longform:start -->
         <section class="section section--muted section--longform-editorial" aria-labelledby="lf-home-h2">
             <div class="container">
@@ -632,29 +739,26 @@
                     <h2 id="lf-home-h2">WinPlus Casino Asia — the complete guide to playing on <strong>winplusasia.com</strong></h2>
                 <p><strong>WinPlus</strong> is an Asia-focused multi-vertical online casino that brings together slots, live dealer tables and a full sportsbook under a single, mobile-first lobby. <strong>WinPlus Asia</strong> is the regional player portal for the brand, serving English-speaking players across Vietnam, Thailand, the Philippines, Malaysia, Indonesia, Singapore and the wider South-East Asia region. From your first <strong>WinPlus login</strong> to your first cash-out, the platform is engineered around three things Asian players consistently ask for: real local payment rails, dealers who speak your language, and rules that fit on one screen.</p>
 
-                <h3>Inside the WinPlus game catalogue</h3>
-                <p>The <strong>WinPlus casino</strong> lobby ships with <strong>2,800+ certified titles</strong> across six families. <strong>Video slots</strong> form the heart of the catalogue (2,100+ games) and include Pragmatic Play's <em>Gates of Olympus</em> and <em>Sweet Bonanza</em>, Play'n GO's <em>Book of Dead</em>, Big Time Gaming's original <em>Megaways</em> hits, PG Soft's <em>Mahjong Ways 2</em> and Hacksaw Gaming's <em>Wanted Dead or a Wild</em>. Players who chase progressive prizes will find <strong>180+ jackpot slots</strong> on WinPlus — including networked daily-drop and must-go pools — while <strong>140+ Megaways</strong> and <strong>95+ bonus-buy</strong> titles cover anyone who likes high-variance action. For classic players, the WinPlus arcade also includes RNG roulette, blackjack, baccarat, video poker and an Asian-favourite fishing-shooter category.</p>
+                <h3>Game catalogue &amp; live lobby</h3>
+                <p>Explore the full breakdown of slots, jackpots, live tables and sports markets on <a href="/products">WinPlus games</a> — the figures above are a snapshot, not marketing fluff. Live baccarat, game shows and multiplier roulette stream from Evolution and Pragmatic Play Live studios with bilingual dealers on selected tables.</p>
 
-                <h3>WinPlus live casino — Evolution, Pragmatic Play Live &amp; Asia Gaming</h3>
-                <p>WinPlus runs <strong>320+ live dealer tables</strong> streamed in HD from purpose-built studios in Manila, Taipei, Riga and Bucharest. <strong>Live baccarat</strong> is the centrepiece — speed, squeeze, no-commission, side-bet and dragon-tiger variants run 24/7 — alongside <strong>live blackjack with Bet Behind</strong>, immersive <strong>multi-camera roulette</strong>, and the full Evolution game-show line-up (<em>Crazy Time</em>, <em>Lightning Roulette</em>, <em>Mega Wheel</em>, <em>Monopoly Big Baller</em>). Selected tables host bilingual dealers in <strong>English, Mandarin, Thai, Vietnamese and Bahasa</strong>, with low-stake entry tables for new players and dedicated VIP rooms for high-rollers.</p>
+                <h3>Sportsbook odds &amp; markets</h3>
+                <p>The <strong>WinPlus sportsbook</strong> covers <strong>40+ verticals</strong> with Asian Handicap and decimal prices on football, basketball, cricket, MMA and esports. Cash-out and same-game parlays appear on major leagues; stakes draw from the same wallet as casino play. Read market behaviour tips in our <a href="/blog/exploring-winplusasias-football-and-esports-betting-markets">football &amp; esports guide</a>.</p>
 
-                <h3>The WinPlus sportsbook</h3>
-                <p>The <strong>WinPlus sports</strong> book opens up <strong>40+ sports verticals</strong> with both Asian Handicap and European decimal odds. Football (English Premier League, La Liga, Bundesliga, Serie A, K League, J League, V.League and AFC competitions) leads the offering, followed by basketball (NBA, EuroLeague, KBL), badminton, cricket, tennis, MMA, esports (Dota 2, CS2, League of Legends, Valorant, Mobile Legends), virtual sports and live in-play markets. Cash-out is available on selected pre-match and in-play bets, and same-game parlays cover the major football leagues. Every <strong>WinPlus sportsbook</strong> bet draws from the same wallet you use for slots and live casino.</p>
+                <h3>Bonus wagering rules</h3>
+                <p>The welcome pack (150% up to $600, 100 free spins, 35× rollover on slots, $50 min deposit, 21-day window, $300 max free-spin win) is spelled out on <a href="/promotions">Bonuses</a> and the live promo card. Track active rollover in <strong>Account → Active bonuses</strong>; slots count fully unless the card lists an exception. Never raise stakes above the promo max-bet line while wagering is open.</p>
 
-                <h3>WinPlus bonuses, welcome pack &amp; loyalty</h3>
-                <p>The headline <strong>WinPlus welcome bonus</strong> stacks a first-deposit match with free spins on hand-picked Pragmatic Play and PG Soft slots — exact percentage and cap are shown on the live promo card before you opt in. Regular players get <strong>weekend reload ladders</strong>, <strong>live-casino cashback</strong> (a percentage back on net losses across qualifying tables), <strong>Drops &amp; Wins-style daily races</strong>, and a tiered <strong>VIP lane</strong> that unlocks higher withdrawal caps, a dedicated host and birthday rewards. All <strong>WinPlus bonus</strong> rules — wagering multiple, game weighting, max bet during the bonus, expiry window — are listed on the promo card before opt-in, never buried.</p>
-
-                <h3>Payments &amp; cash-outs designed for Asia</h3>
-                <p>WinPlus supports the deposit rails that actually work in the region: <strong>local bank transfer</strong> via QR or instant-pay providers, <strong>e-wallets</strong> (Skrill, Neteller, Help2Pay, EeziePay and regional partners), <strong>Visa &amp; Mastercard</strong>, and <strong>cryptocurrency</strong> (USDT TRC-20/ERC-20, BTC, ETH) where permitted in your country. Deposits land in the WinPlus cashier in seconds; withdrawals are processed in a single risk-checked queue with most cash-outs settling in <strong>under 24 hours</strong> after KYC. Crypto and e-wallet withdrawals usually arrive fastest, with bank cards typically clearing in 1–3 business days.</p>
+                <h3>Payments &amp; KYC</h3>
+                <p>Deposits use QR bank transfer, Help2Pay, EeziePay, cards, Skrill, Neteller and crypto where allowed. Upload ID and proof of address early, and keep withdrawal names aligned with your payment method — that combination prevents most delay tickets. Timing expectations match the cashier after verification, not forum gossip.</p>
 
                 <h3>Licensing, RNG fairness &amp; security</h3>
-                <p>The licensing partner behind WinPlus displays its licence badge and number in the lobby footer — common combinations across regulated Asia-facing brands include the <strong>Curaçao Gaming Control Board</strong>, the <strong>Philippines (PAGCOR/CEZA)</strong> and, for selected markets, the <strong>Malta Gaming Authority (MGA)</strong>. RNG integrity for every WinPlus slot is audited by independent test houses — <a href="https://www.ecogra.org" rel="noopener noreferrer">eCOGRA</a>, <a href="https://gaminglabs.com" rel="noopener noreferrer">Gaming Laboratories International (GLI)</a>, iTech Labs and BMM Testlabs. On the security side, WinPlus enforces TLS 1.3 across the lobby, supports authenticator-app 2FA, runs proactive bonus-abuse and collusion detection on live tables, and segregates player funds from operational capital.</p>
+                <p>WinPlus holds licence <strong>OGL/2024/1262/0493</strong> issued by the <a href="https://www.gamingcuracao.com/" rel="noopener noreferrer">Cura&ccedil;ao Gaming Authority (CGA)</a>. Verify on the <a href="https://www.gamingcuracao.com/" rel="noopener noreferrer">CGA public register</a> before you deposit. Slot RNGs are tested by <a href="https://www.ecogra.org" rel="noopener noreferrer">eCOGRA</a>, <a href="https://gaminglabs.com" rel="noopener noreferrer">GLI</a>, iTech Labs and BMM Testlabs. The lobby enforces TLS 1.3, optional authenticator 2FA, and segregated player funds.</p>
 
-                <h3>WinPlus on mobile</h3>
-                <p>Roughly 78% of WinPlus Asia sessions start on a phone. The WinPlus lobby is built in responsive HTML5, runs natively in Safari on iOS and Chrome on Android, and supports "Add to Home Screen" PWA install with no app store required — so deposits, slot spins and live dealer streams behave the same on a 6-inch screen as on a desktop. The cashier, bonus tracker and live-chat support all stay accessible from the bottom navigation bar throughout play.</p>
+                <h3>Mobile PWA guide</h3>
+                <p>WinPlus runs in mobile Safari and Chrome without a forced app install. Tap <strong>Add to Home Screen</strong> to pin a PWA shortcut — cashier, bonus tracker and live streams stay in the bottom navigation bar. Avoid sideloaded APKs that mimic the brand; use only official links from winplusasia.com.</p>
 
-                <h3>WinPlus support &amp; account help</h3>
-                <p>The WinPlus support team is online <strong>24/7</strong> via in-lobby live chat and email, with an average response time under 90 seconds during peak Asia hours. The most common topics — verifying ID, enabling 2FA, deposit issues, bonus wagering progress, and withdrawal timing — are covered in detail on our <a href="/help-center">Help &amp; FAQs</a> page. For editorial questions, corrections or partnership enquiries about <strong>winplusasia.com</strong>, email us at <a href="mailto:sparta4444@protonmail.com">sparta4444@protonmail.com</a>.</p>
+                <h3>Editorial contact &amp; account help</h3>
+                <p>In-lobby live chat answers login, KYC, bonus and withdrawal questions 24/7. For corrections or partnerships about <strong>winplusasia.com</strong>, use our <a href="/contact">contact page</a> — we cannot access player accounts from the editorial inbox.</p>
 
                 <h3>Responsible play at WinPlus</h3>
                 <p>Gambling should always feel like entertainment. Every WinPlus account ships with <strong>deposit limits</strong>, <strong>loss limits</strong>, <strong>session reminders</strong>, <strong>cool-off periods</strong> and <strong>self-exclusion</strong> tools — turn them on from your account security page in under a minute. If you ever feel play is no longer optional, free confidential help is available through <a href="https://www.begambleaware.org" rel="noopener noreferrer">BeGambleAware</a>, <a href="https://www.gamcare.org.uk" rel="noopener noreferrer">GamCare</a>, <a href="https://www.gamblingtherapy.org" rel="noopener noreferrer">Gambling Therapy</a> and the <a href="https://www.ncpgambling.org" rel="noopener noreferrer">NCPG</a>. Our <a href="/responsible-gaming">Responsible gaming</a> hub expands on warning signs, financial counselling routes and the WinPlus tools you can use today.</p>
@@ -671,7 +775,62 @@
             </div>
         </section>
         <!-- longform:end -->
-    </main>
+    
+<!-- hub-crosslinks -->
+<section class="section section--tight site-hub-crosslinks" aria-labelledby="site-hub-crosslinks-heading">
+            <div class="container">
+                <div class="card-surface site-hub-crosslinks__inner">
+                    <header class="section-head section-head--center">
+                        <h2 id="site-hub-crosslinks-heading" class="section-head__title">Explore WinPlus Asia</h2>
+                        <p class="section-head__sub">Hub pages, player guides, and independent references we cite in our reviews.</p>
+                    </header>
+                    <div class="site-hub-crosslinks__grid">
+                        <div>
+                            <h3 class="site-hub-crosslinks__label">Play &amp; learn</h3>
+                            <ul class="site-hub-crosslinks__list">
+                                <li><a href="/">Home overview</a></li>
+                                <li><a href="/products">Games &amp; studios</a></li>
+                                <li><a href="/promotions">Bonuses &amp; promo terms</a></li>
+                                <li><a href="/blog">Blog guides (25 articles)</a></li>
+                                <li><a href="/help-center">Help centre FAQs</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="site-hub-crosslinks__label">Trust &amp; policies</h3>
+                            <ul class="site-hub-crosslinks__list">
+                                <li><a href="/about-us">About &amp; team</a></li>
+                                <li><a href="/editorial-policy">Editorial standards</a></li>
+                                <li><a href="/responsible-gaming">Responsible play</a></li>
+                                <li><a href="/privacy-policy">Privacy policy</a></li>
+                                <li><a href="/terms-conditions">Terms</a></li>
+                                <li><a href="/contact">Contact</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="site-hub-crosslinks__label">Popular guides</h3>
+                            <ul class="site-hub-crosslinks__list">
+                                <li><a href="/blog/common-winplusasia-login-problems-and-why-they-happen">Login problems</a></li>
+                                <li><a href="/blog/withdrawal-processing-and-verification-explained-for-winplusasia">Withdrawals &amp; KYC</a></li>
+                                <li><a href="/blog/how-bonus-campaigns-are-structured-on-winplusasia-casino">Bonus campaigns</a></li>
+                                <li><a href="/blog/the-mobile-gaming-experience-on-winplusasia-reviewed">Mobile play</a></li>
+                                <li><a href="/blog/understanding-fair-play-systems-used-on-winplusasia">Fair play &amp; RNG</a></li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3 class="site-hub-crosslinks__label">Independent references</h3>
+                            <ul class="site-hub-crosslinks__list">
+                                <li><a href="https://www.gamingcuracao.com/" rel="noopener noreferrer">CGA licence register</a></li>
+                                <li><a href="https://www.ecogra.org" rel="noopener noreferrer">eCOGRA</a></li>
+                                <li><a href="https://gaminglabs.com" rel="noopener noreferrer">GLI</a></li>
+                                <li><a href="https://www.begambleaware.org" rel="noopener noreferrer">BeGambleAware</a></li>
+                                <li><a href="https://www.gamcare.org.uk" rel="noopener noreferrer">GamCare</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+</main>
 
     <div id="partial-footer"></div>
 </body>

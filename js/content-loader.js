@@ -38,7 +38,7 @@
             ],
             trust: {
                 licensedBy:
-                    'Licence is held by the operator where you play — common examples include Curaçao eGaming, Malta Gaming Authority (MGA), or PAGCOR. Always confirm the badge and licence number in the site footer before depositing, and cross-check the regulator\u2019s public register when in doubt.',
+                    'WinPlus holds licence OGL/2024/1262/0493 issued by the Curaçao Gaming Authority (CGA). Verify status anytime on the CGA public register before you deposit.',
                 certifiedByHeading: 'Certified & tested by',
                 certifiedBy: [
                     'Gaming Laboratories International (GLI)',
@@ -511,7 +511,7 @@
                 '</div>' +
                 '<div class="facts-trust">' +
                 '<dl class="facts-trust__dl">' +
-                '<dt class="facts-trust__dt">Licensed by</dt><dd class="facts-trust__dd">' +
+                '<dt class="facts-trust__dt">WinPlus licensing partner</dt><dd class="facts-trust__dd">' +
                 esc(t.licensedBy || '') +
                 '</dd>' +
                 (t.certifiedByHeading

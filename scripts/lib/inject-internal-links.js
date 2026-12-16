@@ -133,4 +133,78 @@ function injectInternalLinks(html, blogs, currentSlug, opts = {}) {
   return result;
 }
 
-module.exports = { injectInternalLinks };
+const SITE_HUB_ENTRIES = [
+  { phrase: 'About WinPlus Asia', href: '/about-us' },
+  { phrase: 'editorial standards', href: '/editorial-policy' },
+  { phrase: 'Editorial standards', href: '/editorial-policy' },
+  { phrase: 'responsible play', href: '/responsible-gaming' },
+  { phrase: 'Responsible gaming', href: '/responsible-gaming' },
+  { phrase: 'Help centre', href: '/help-center' },
+  { phrase: 'help center', href: '/help-center' },
+  { phrase: 'Help center', href: '/help-center' },
+  { phrase: 'welcome bonus', href: '/promotions' },
+  { phrase: 'WinPlus bonus', href: '/promotions' },
+  { phrase: 'bonus terms', href: '/promotions' },
+  { phrase: 'game catalogue', href: '/products' },
+  { phrase: 'WinPlus games', href: '/products' },
+  { phrase: 'privacy policy', href: '/privacy-policy' },
+  { phrase: 'Terms and Conditions', href: '/terms-conditions' },
+];
+
+/**
+ * Link phrases to core site hubs (not blog slugs).
+ */
+function injectSiteHubLinks(html, opts = {}) {
+  const maxLinks = opts.maxLinks ?? 6;
+  const maxPerHref = opts.maxPerHref ?? 1;
+
+  if (!html || typeof html !== 'string') return html;
+
+  function escapeRegex(s) {
+    return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  }
+
+  function isInsideAnchor(textBeforeMatch) {
+    const lastOpen = Math.max(textBeforeMatch.lastIndexOf('<a '), textBeforeMatch.lastIndexOf('<a>'));
+    const lastClose = textBeforeMatch.lastIndexOf('</a>');
+    if (lastOpen === -1) return false;
+    return lastClose === -1 || lastOpen > lastClose;
+  }
+
+  function isInsideHeading(textBeforeMatch) {
+    const tags = ['<h1', '<h2', '<h3', '<h4'];
+    const closeTags = ['</h1>', '</h2>', '</h3>', '</h4>'];
+    const lastOpen = Math.max(...tags.map((t) => textBeforeMatch.lastIndexOf(t)));
+    const lastClose = Math.max(...closeTags.map((t) => textBeforeMatch.lastIndexOf(t)));
+    if (lastOpen === -1) return false;
+    return lastClose === -1 || lastOpen > lastClose;
+  }
+
+  const sorted = [...SITE_HUB_ENTRIES].sort((a, b) => b.phrase.length - a.phrase.length);
+  const linkCount = { total: 0, byHref: {} };
+  let result = html;
+
+  for (const { phrase, href } of sorted) {
+    if (linkCount.total >= maxLinks) break;
+    if ((linkCount.byHref[href] || 0) >= maxPerHref) continue;
+
+    const re = new RegExp(escapeRegex(phrase), 'gi');
+    let found = false;
+    result = result.replace(re, (match, offset, fullString) => {
+      if (found) return match;
+      const before = fullString.substring(0, offset);
+      if (isInsideAnchor(before)) return match;
+      if (isInsideHeading(before)) return match;
+      if (linkCount.total >= maxLinks) return match;
+      if ((linkCount.byHref[href] || 0) >= maxPerHref) return match;
+      found = true;
+      linkCount.total++;
+      linkCount.byHref[href] = (linkCount.byHref[href] || 0) + 1;
+      return `<a href="${href}" title="${phrase}">${match}</a>`;
+    });
+  }
+
+  return result;
+}
+
+module.exports = { injectInternalLinks, injectSiteHubLinks };

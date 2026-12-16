@@ -1,6 +1,8 @@
 import fs from 'fs';
 
-const x = fs.readFileSync(new URL('../seo-audit-report-after.xml', import.meta.url), 'utf8');
+const file = process.argv[2] || 'seo-audit-report-after2.xml';
+const x = fs.readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
+console.log(`Parsing ${file}\n`);
 
 const rules = [...x.matchAll(/<rule id="([^"]+)" status="(fail|warn)"[^>]*>([\s\S]*?)<\/rule>/g)];
 const targets = ['content-duplicate', 'content-word', 'core-canonical', 'core-title', 'geo-content', 'url-slug', 'technical-trailing'];

@@ -2646,7 +2646,7 @@ h2[id] {
 
 @media (min-width: 768px) {
     .footer__grid {
-        grid-template-columns: 1.3fr repeat(3, 1fr);
+        grid-template-columns: 1.3fr repeat(4, 1fr);
     }
 }
 
