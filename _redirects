@@ -10,7 +10,7 @@
 /terms-conditions.html /terms-conditions 301
 /responsible-gaming.html /responsible-gaming 301
 /blog/index.html /blog 301
-/blog/ /blog 301
+# Note: do not redirect /blog/ → /blog (Cloudflare Pages adds trailing slashes and causes a loop).
 
 # Friendly URL aliases (marketing / legacy)
 /games /products 301
