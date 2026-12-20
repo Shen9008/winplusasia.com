@@ -18,7 +18,7 @@ const sorted = [...blogs].sort((a, b) => String(b.published_date).localeCompare(
 
 const cards = sorted
   .map((post) => {
-    const url = `/blog/${post.slug}`;
+    const url = `/blog/${post.slug}/`;
     const title = esc(post.title);
     const excerpt = esc(post.excerpt || post.meta_description || '');
     const date = esc(post.published_date || '');
@@ -38,7 +38,7 @@ const cards = sorted
 
 const intro = sorted
   .slice(0, 8)
-  .map((p) => `<li><a href="/blog/${esc(p.slug)}">${esc(p.title)}</a></li>`)
+  .map((p) => `<li><a href="/blog/${esc(p.slug)}/">${esc(p.title)}</a></li>`)
   .join('\n                        ');
 
 let html = fs.readFileSync(indexPath, 'utf8');
@@ -70,7 +70,20 @@ if (!html.includes('blog-index-intro')) {
 html = html.replace(/href="\.\.\/help-center\.html"/g, 'href="/help-center"');
 html = html.replace(/href="\.\.\/responsible-gaming\.html"/g, 'href="/responsible-gaming"');
 html = html.replace(/href="\.\.\/index\.html"/g, 'href="/"');
-html = html.replace(/href="\/blog\/"/g, 'href="/blog"');
+const archiveList = sorted
+  .map((p) => `<li><a href="/blog/${esc(p.slug)}/">${esc(p.title)}</a></li>`)
+  .join('\n                            ');
+const archiveBlock = `                <nav class="blog-archive-sitemap prose" aria-label="All blog articles">
+                    <h2 id="blog-full-index">Complete article index</h2>
+                    <p>Crawler-friendly list of every WinPlus Asia guide (canonical URLs).</p>
+                    <ul>
+                            ${archiveList}
+                    </ul>
+                </nav>`;
+
+if (!html.includes('blog-archive-sitemap')) {
+  html = html.replace('<!-- hub-crosslinks -->', `${archiveBlock}\n\n<!-- hub-crosslinks -->`);
+}
 
 fs.writeFileSync(indexPath, html);
 console.log(`Synced ${sorted.length} static blog cards into blog/index.html`);

@@ -22,8 +22,9 @@ function walk(dir, out = []) {
 
 function fixContent(s) {
   return s
-    .replace(/href="(\/blog\/[a-z0-9-]+)(?<!\/)(?=")/gi, 'href="$1/"')
-    .replace(/href='(\/blog\/[a-z0-9-]+)(?<!\/)(?=')/gi, "href='$1/'");
+    .replace(/href="(\/blog\/[a-z0-9-]+)"(?=>)/gi, 'href="$1/"')
+    .replace(/href='(\/blog\/[a-z0-9-]+)'(?=>)/gi, "href='$1/'")
+    .replace(/\/""/g, '/"');
 }
 
 let touched = 0;
