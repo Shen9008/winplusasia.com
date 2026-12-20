@@ -135,7 +135,7 @@
             '<article class="card-surface blog-card blog-card--with-thumb">' +
             '<a class="blog-card__link" href="/blog/' +
             slug +
-            '">' +
+            '/">' +
             '<div class="blog-card__media">' +
             '<div class="blog-card__media-inner">' +
             '<img class="blog-card__img" src="' +

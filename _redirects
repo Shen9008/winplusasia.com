@@ -9,7 +9,9 @@
 /help-center.html /help-center 301
 /terms-conditions.html /terms-conditions 301
 /responsible-gaming.html /responsible-gaming 301
-/blog/index.html /blog 301
+/blog/index.html /blog/ 301
+# One canonical blog post URL (trailing slash); avoids GSC duplicate /blog/slug vs /blog/slug/
+/blog/:slug /blog/:slug/ 301
 # Note: do not redirect /blog/ → /blog (Cloudflare Pages adds trailing slashes and causes a loop).
 
 # Friendly URL aliases (marketing / legacy)
