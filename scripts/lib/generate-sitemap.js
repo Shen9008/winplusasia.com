@@ -47,7 +47,15 @@ function generateSitemap(opts = {}) {
 
   const blogUrls = blogs.map((b) => {
     const slug = b.slug || '';
-    const lastmod = b.published_date || '2025-01-01';
+    const postPath = path.join(ROOT, 'blog', slug, 'index.html');
+    let lastmod = b.published_date || '2025-01-01';
+    try {
+      if (fs.existsSync(postPath)) {
+        lastmod = fs.statSync(postPath).mtime.toISOString().slice(0, 10);
+      }
+    } catch {
+      /* keep published_date */
+    }
     return `  <url>
     <loc>${getBlogPostUrl(slug)}</loc>
     <lastmod>${lastmod}</lastmod>

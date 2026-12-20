@@ -40,21 +40,21 @@ function normalizeBlogPath() {
 }
 
 /**
- * Public blog index URL, no trailing slash (e.g. https://example.com/blog).
+ * Public blog index URL with trailing slash (matches Cloudflare directory canonical).
  */
 function getBlogIndexUrl() {
-  return `${getSiteOrigin()}${normalizeBlogPath()}`;
+  return `${getSiteOrigin()}${normalizeBlogPath()}/`;
 }
 
 /**
- * Canonical post URL: `/blog/{slug}` as absolute URL — no trailing slash.
+ * Canonical post URL: `/blog/{slug}/` — trailing slash matches live 200 URL after redirect.
  */
 function getBlogPostUrl(slug) {
   const s = String(slug || '')
     .trim()
     .replace(/^\/+|\/+$/g, '');
-  const base = getBlogIndexUrl();
-  return s ? `${base}/${s}` : base;
+  const base = `${getSiteOrigin()}${normalizeBlogPath()}`;
+  return s ? `${base}/${s}/` : `${base}/`;
 }
 
 /**

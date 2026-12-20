@@ -164,10 +164,26 @@
         );
     }
 
+    function applyPaginationRobots() {
+        var page = parsePageFromLocation();
+        if (page <= 1) return;
+        var existing = document.querySelector('meta[name="robots"]');
+        if (existing) {
+            existing.setAttribute('content', 'noindex, follow');
+            return;
+        }
+        var m = document.createElement('meta');
+        m.setAttribute('name', 'robots');
+        m.setAttribute('content', 'noindex, follow');
+        document.head.appendChild(m);
+    }
+
     function run() {
         var grid = document.getElementById('blog-posts-grid');
         var nav = document.getElementById('blog-pagination');
         if (!grid) return;
+
+        applyPaginationRobots();
 
         fetch('/assets/data/blogs.json')
             .then(function (r) {

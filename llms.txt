@@ -10,6 +10,10 @@
 - https://winplusasia.com/about-us
 - https://winplusasia.com/blog/
 
+## Discovery
+- Sitemap: https://winplusasia.com/sitemap.xml
+- RSS: https://winplusasia.com/feed.xml
+
 ## Editorial
 - Author: Fazal Abbas, Online Casino Reviewer & Digital Content Writer
 - Editorial policy: https://winplusasia.com/editorial-policy

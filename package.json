@@ -15,6 +15,7 @@
     "sync:blog-index": "node scripts/sync-blog-index-static.mjs",
     "normalize:links": "node scripts/normalize-internal-links.mjs",
     "enhance:eeat-links": "node scripts/enhance-eeat-links.mjs && node scripts/inject-hub-links-core.mjs && node scripts/backfill-internal-links.js --force",
+    "seo:indexing": "node scripts/seo-indexing-fix.mjs",
     "fix:blog-urls": "node scripts/normalize-blog-page-urls.js",
     "deploy": "wrangler pages deploy . --project-name=winplusasia --branch=main --skip-caching",
     "longform:merge": "node scripts/merge-longform.mjs",
