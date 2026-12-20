@@ -834,3 +834,63 @@ a:hover {
     color: var(--muted);
     max-width: 72ch;
 }
+
+/* Editorial insight packs (indexing / E-E-A-T) */
+.editorial-insight-pack-wrap {
+    padding-top: 0;
+}
+
+.editorial-insight-pack {
+    padding: 1.35rem 1.5rem;
+    margin: 1.5rem 0;
+    border: 1px solid color-mix(in srgb, var(--accent, #d4af37) 28%, var(--border));
+    background: color-mix(in srgb, var(--surface-elevated, #141414) 92%, #1a1608);
+}
+
+.editorial-insight-pack__kicker {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent, #d4af37);
+    margin: 0 0 0.5rem;
+}
+
+.editorial-insight-pack__title {
+    font-size: 1.2rem;
+    margin: 0 0 0.75rem;
+    line-height: 1.35;
+}
+
+.editorial-insight-pack__body {
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+.editorial-insight-pack__body ul,
+.editorial-insight-pack__body ol {
+    margin: 0.75rem 0;
+    padding-left: 1.25rem;
+}
+
+.editorial-insight-pack__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    margin: 0.75rem 0;
+}
+
+.editorial-insight-pack__table th,
+.editorial-insight-pack__table td {
+    border: 1px solid var(--border);
+    padding: 0.45rem 0.6rem;
+    text-align: left;
+}
+
+.editorial-insight-pack__byline {
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin: 1rem 0 0;
+    border-top: 1px solid var(--border);
+    padding-top: 0.75rem;
+}

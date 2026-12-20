@@ -18,6 +18,7 @@
     "seo:indexing": "node scripts/seo-indexing-fix.mjs",
     "normalize:blog-hrefs": "node scripts/normalize-blog-href-slashes.mjs",
     "fix:blog-hrefs": "node scripts/fix-broken-blog-hrefs.mjs",
+    "inject:insights": "node scripts/inject-editorial-insights.mjs",
     "fix:blog-urls": "node scripts/normalize-blog-page-urls.js",
     "deploy": "wrangler pages deploy . --project-name=winplusasia --branch=main --skip-caching",
     "longform:merge": "node scripts/merge-longform.mjs",
