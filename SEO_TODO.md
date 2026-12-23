@@ -30,6 +30,15 @@ Do not treat licence numbers, bonus figures, contact details, or author credenti
 - [TODO: OI-008] Affiliate programme disclosure wording approval + tracking domains list.
 - [TODO: OI-009] GSC traffic data for 25 blog slugs before merge/redirect.
 - [TODO: OI-010] Approve post-merge clusters and 301 map (Phase 6).
+- [TODO: OI-011] Author bio, photo, credentials (`author/fazal-abbas/`).
+- [TODO: OI-012] Named editor separate from author.
+- [TODO: OI-013] Session-mix chart source or remove (`index.html`).
+- [TODO: OI-014] og:locale / hreflang decision.
+- [TODO: OI-015] Guide site support hours for Quick facts.
+- [TODO: OI-016] Corrections workflow contact.
+- [TODO: OI-017] Legal publisher name for terms/privacy.
+- [TODO: OI-018] Licence self-verify steps for readers.
+- [TODO: OI-019] Original cashier/KYC screenshots.
 
 ---
 

@@ -15,14 +15,14 @@
 
 | URL | type | title (len) | meta desc (len) | H1 | words | canonical | robots | schema | in | out | byline | updated | imgs (empty/miss) | WinPlus× | keywords |
 |-----|------|-------------|-----------------|-----|-------|-----------|--------|--------|----|----|--------|---------|-------------------|----------|----------|
-| / | hub | WinPlus Casino Asia — 2,800+ Slots &amp; L (68) | Play 2,800+ slots, 320+ live tables and … (137) | WinPlus Casino — slots, live tables | 2332 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 20 | y | y | 14/0/0 | 188 | n |
+| / | hub | WinPlus Casino Asia — 2,800+ Slots &amp; L (68) | Play 2,800+ slots, 320+ live tables and … (137) | WinPlus Casino — slots, live tables | 2338 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 20 | y | y | 14/0/0 | 179 | n |
 | /products | hub | WinPlus Games: 2,800+ Slots &amp; Live Cas (61) | Browse the full WinPlus game library: 2,… (144) | WinPlus Casino games — slots, live  | 2224 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 20 | y | y | 4/0/0 | 134 | n |
 | /promotions | hub | WinPlus Bonuses: Welcome Pack, Reloads &am (60) | Claim the WinPlus welcome pack, weekend … (146) | WinPlus Casino bonuses &amp; offers | 2041 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 21 | y | y | 5/0/0 | 133 | n |
 | /about-us | hub | About WinPlus Asia — Licensing, Team &amp; (55) | Meet the WinPlus Asia team behind winplu… (148) | About WinPlus — Asia's fast-growing | 2071 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 19 | y | y | 1/0/0 | 135 | n |
 | /editorial-policy | hub | WinPlus Editorial Standards — How We Verif (54) | See how the WinPlus Asia team verifies g… (147) | Editorial standards &amp; accuracy | 2139 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 16 | y | y | 1/1/0 | 104 | n |
 | /privacy-policy | hub | WinPlus Asia Privacy Policy — Data &amp; C (58) | How WinPlus Asia collects, uses and prot… (140) | Privacy policy | 1606 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 17 | y | y | 1/1/0 | 80 | n |
 | /contact | hub | Contact WinPlus Asia — Support, Press &amp (56) | Reach the WinPlus Asia team for correcti… (143) | Contact us | 1901 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 18 | y | y | 1/1/0 | 111 | n |
-| /help-center | hub | WinPlus Help Center — Login, KYC &amp; Wit (54) | Get instant answers on WinPlus login, KY… (150) | WinPlus help center &amp; FAQs | 1584 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 18 | y | y | 1/0/0 | 178 | n |
+| /help-center | hub | WinPlus Help Center — Login, KYC &amp; Wit (54) | Get instant answers on WinPlus login, KY… (150) | WinPlus help center &amp; FAQs | 1594 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 19 | y | y | 1/0/0 | 173 | n |
 | /terms-conditions | hub | WinPlus Asia Website Terms — Rules for Usi (53) | Terms for using winplusasia.com: content… (148) | Terms &amp; conditions | 1635 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 17 | y | y | 1/1/0 | 77 | n |
 | /responsible-gaming | hub | WinPlus Responsible Gambling: Limits &amp; (59) | See every WinPlus safer-play tool: depos… (153) | WinPlus responsible gambling | 1947 | y | index, follow, max-i | Organization, ImageObject, Con | 36 | 16 | y | y | 1/0/0 | 97 | n |
 | /404 | utility | Page Not Found / WinPlus Asia (29) | This page is not on WinPlus Asia. Browse… (117) | Page not found | 113 | n | noindex, follow |  | 0 | 11 | y | n | 0/0/0 | 17 | n |
@@ -60,9 +60,7 @@
 ### Thin content (hub <800w, article <600w)
 
 ### Official / operator-voice wording (sample grep)
-- / official=FLAG operator=
 - /about-us official= operator=FLAG
-- /help-center official=FLAG operator=
 
 ### Affiliate links missing rel=sponsored (reffpa/tracking)
 
@@ -81,9 +79,9 @@ Sitemap: https://winplusasia.com/sitemap.xml
 - `/*.html$`: blocks explicit `.html` URLs; hubs served extensionless — OK if no inbound .html links.
 
 ### Sitemap
-- URLs: 36
-- Unique lastmod values: 1 (2026-12-20)
-- changefreq/priority still present: true
+- URLs: 38
+- Unique lastmod values: 2 (2026-12-23, 2026-12-20)
+- changefreq/priority still present: false
 - Blog trailing slash: true vs hubs without slash
 
 ### hreflang / locale
