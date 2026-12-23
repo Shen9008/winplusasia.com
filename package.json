@@ -28,7 +28,9 @@
     "cf:whoami": "wrangler whoami",
     "pages:create": "wrangler pages project create winplusasia --production-branch main",
     "pages:deploy": "wrangler pages deploy . --project-name=winplusasia --branch=main --skip-caching",
-    "serve": "serve ."
+    "serve": "serve .",
+    "build": "node scripts/seo-phase1-audit.mjs && node scripts/validate-jsonld.mjs",
+    "audit:seo": "node scripts/seo-phase1-audit.mjs"
   },
   "devDependencies": {
     "dotenv": "^16.5.0",
