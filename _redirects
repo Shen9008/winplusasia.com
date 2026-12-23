@@ -27,3 +27,23 @@
 # Legacy ghost paths from old CMS
 /about /about-us 301
 /author/* /about-us 301
+
+# Content cluster 301s (Phase 6 — owner approval OI-010)
+/blog/common-winplusasia-login-problems-and-why-they-happen /blog/important-things-new-players-should-know-before-joining-winplusasia 301
+/blog/common-winplusasia-login-problems-and-why-they-happen/ /blog/important-things-new-players-should-know-before-joining-winplusasia/ 301
+/blog/how-online-transactions-are-managed-on-winplusasia-casino /blog/withdrawal-processing-and-verification-explained-for-winplusasia 301
+/blog/how-online-transactions-are-managed-on-winplusasia-casino/ /blog/withdrawal-processing-and-verification-explained-for-winplusasia/ 301
+/blog/how-winplusasia-supports-secure-online-gaming-transactions /blog/withdrawal-processing-and-verification-explained-for-winplusasia 301
+/blog/how-winplusasia-supports-secure-online-gaming-transactions/ /blog/withdrawal-processing-and-verification-explained-for-winplusasia/ 301
+/blog/understanding-reward-features-available-for-winplusasia-members /blog/how-bonus-campaigns-are-structured-on-winplusasia-casino 301
+/blog/understanding-reward-features-available-for-winplusasia-members/ /blog/how-bonus-campaigns-are-structured-on-winplusasia-casino/ 301
+/blog/why-smartphone-players-prefer-accessing-winplusasia-games /blog/the-mobile-gaming-experience-on-winplusasia-reviewed 301
+/blog/why-smartphone-players-prefer-accessing-winplusasia-games/ /blog/the-mobile-gaming-experience-on-winplusasia-reviewed/ 301
+/blog/how-sports-betting-complements-casino-entertainment-on-winplusasia /blog/exploring-winplusasias-football-and-esports-betting-markets 301
+/blog/how-sports-betting-complements-casino-entertainment-on-winplusasia/ /blog/exploring-winplusasias-football-and-esports-betting-markets/ 301
+/blog/the-real-time-casino-experience-available-on-winplusasia /blog/comparing-live-baccarat-and-roulette-gameplay-on-winplusasia 301
+/blog/the-real-time-casino-experience-available-on-winplusasia/ /blog/comparing-live-baccarat-and-roulette-gameplay-on-winplusasia/ 301
+/blog/key-features-that-differentiate-winplusasia-from-other-platforms /blog/understanding-fair-play-systems-used-on-winplusasia 301
+/blog/key-features-that-differentiate-winplusasia-from-other-platforms/ /blog/understanding-fair-play-systems-used-on-winplusasia/ 301
+/blog/an-introduction-to-the-gaming-experience-offered-by-winplusasia /blog/what-new-members-should-explore-first-on-winplusasia 301
+/blog/an-introduction-to-the-gaming-experience-offered-by-winplusasia/ /blog/what-new-members-should-explore-first-on-winplusasia/ 301
