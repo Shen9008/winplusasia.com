@@ -9,6 +9,7 @@
 /help-center.html /help-center 301
 /terms-conditions.html /terms-conditions 301
 /responsible-gaming.html /responsible-gaming 301
+/bonus-terms.html /bonus-terms 301
 /blog/index.html /blog/ 301
 # One canonical blog post URL (trailing slash); avoids GSC duplicate /blog/slug vs /blog/slug/
 /blog/:slug /blog/:slug/ 301

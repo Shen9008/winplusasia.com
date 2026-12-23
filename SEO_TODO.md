@@ -33,4 +33,11 @@ Do not treat licence numbers, bonus figures, contact details, or author credenti
 
 ---
 
+## Phase 2 completed (pending owner)
+
+- Author profile placeholders at `/author/fazal-abbas/`
+- `/bonus-terms` stub — all numeric terms need OI-007
+- Adrian Yong references consolidated to Fazal Abbas until OI-012
+- `/author/` removed from robots disallow
+
 *Updated automatically during SEO phases; see also `/OWNER_INPUT_NEEDED.md` (Phase 8).*

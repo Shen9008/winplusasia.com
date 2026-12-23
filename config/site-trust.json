@@ -1,0 +1,35 @@
+{
+  "positioning": {
+    "siteRole": "independent_affiliate_guide",
+    "siteName": "WinPlus Asia",
+    "brandName": "WinPlus",
+    "disclaimerShort": "Independent guide — not owned or operated by the WinPlus casino operator. We may earn a commission if you visit the operator via our links.",
+    "operatorRelationship": "[TODO: OI-001 — confirm affiliate vs operator-owned]"
+  },
+  "people": {
+    "author": {
+      "name": "Fazal Abbas",
+      "role": "Lead reviewer",
+      "profilePath": "/author/fazal-abbas/",
+      "bio": "[TODO: OI-011 — two-sentence bio + credentials]",
+      "sameAs": []
+    },
+    "editor": {
+      "name": "Fazal Abbas",
+      "role": "Managing editor",
+      "profilePath": "/author/fazal-abbas/",
+      "note": "Consolidated to one named person until OI-012 confirms separate editor."
+    }
+  },
+  "affiliate": {
+    "disclosureLong": "Affiliate disclosure: winplusasia.com is an independent English-language guide. Some links go to the WinPlus operator via tracking URLs; we may earn a commission at no extra cost to you. Offers change — always confirm terms in the operator cashier. 18+ only. Gamble responsibly.",
+    "linkRel": "sponsored nofollow noopener noreferrer",
+    "trackingHosts": ["reffpa.com"]
+  },
+  "licence": {
+    "displayOnlyOnHubs": ["/about-us", "/editorial-policy", "/help-center", "/bonus-terms/"],
+    "number": "[TODO: OI-004 — confirm OGL/2024/1262/0493 still current]",
+    "registerUrl": "https://www.gamingcuracao.com/",
+    "verifySteps": "Search the public CGA register for the licence number; match legal entity name to the operator named in T&Cs."
+  }
+}
