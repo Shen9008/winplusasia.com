@@ -29,5 +29,18 @@ for (const file of walk(root)) {
   }
 }
 
+// Person/Article sanity (visible cross-check)
+for (const file of walk(root)) {
+  const html = fs.readFileSync(file, 'utf8');
+  if (html.includes('"@type": "Review"') || html.includes('"@type":"Review"')) {
+    console.error('Review schema without visible reviews:', path.relative(root, file));
+    errors++;
+  }
+  if (html.includes('"@type": "AggregateRating"')) {
+    console.error('AggregateRating not allowed:', path.relative(root, file));
+    errors++;
+  }
+}
+
 if (errors) process.exit(1);
 console.log('JSON-LD OK on all pages');

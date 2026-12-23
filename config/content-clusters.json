@@ -1,0 +1,24 @@
+{
+  "_note": "301 targets for cannibalised posts; source HTML files kept. Owner must approve OI-010 before deploy assumes traffic safety.",
+  "redirects": [
+    ["/blog/common-winplusasia-login-problems-and-why-they-happen/", "/blog/important-things-new-players-should-know-before-joining-winplusasia/"],
+    ["/blog/how-online-transactions-are-managed-on-winplusasia-casino/", "/blog/withdrawal-processing-and-verification-explained-for-winplusasia/"],
+    ["/blog/how-winplusasia-supports-secure-online-gaming-transactions/", "/blog/withdrawal-processing-and-verification-explained-for-winplusasia/"],
+    ["/blog/understanding-reward-features-available-for-winplusasia-members/", "/blog/how-bonus-campaigns-are-structured-on-winplusasia-casino/"],
+    ["/blog/why-smartphone-players-prefer-accessing-winplusasia-games/", "/blog/the-mobile-gaming-experience-on-winplusasia-reviewed/"],
+    ["/blog/how-sports-betting-complements-casino-entertainment-on-winplusasia/", "/blog/exploring-winplusasias-football-and-esports-betting-markets/"],
+    ["/blog/the-real-time-casino-experience-available-on-winplusasia/", "/blog/comparing-live-baccarat-and-roulette-gameplay-on-winplusasia/"],
+    ["/blog/key-features-that-differentiate-winplusasia-from-other-platforms/", "/blog/understanding-fair-play-systems-used-on-winplusasia/"],
+    ["/blog/an-introduction-to-the-gaming-experience-offered-by-winplusasia/", "/blog/what-new-members-should-explore-first-on-winplusasia/"]
+  ],
+  "pillars": {
+    "account": "/blog/important-things-new-players-should-know-before-joining-winplusasia/",
+    "payments": "/blog/withdrawal-processing-and-verification-explained-for-winplusasia/",
+    "bonuses": "/blog/how-bonus-campaigns-are-structured-on-winplusasia-casino/",
+    "slots": "/blog/how-slot-game-features-improve-player-engagement-on-winplusasia/",
+    "live": "/blog/comparing-live-baccarat-and-roulette-gameplay-on-winplusasia/",
+    "sports": "/blog/exploring-winplusasias-football-and-esports-betting-markets/",
+    "mobile": "/blog/the-mobile-gaming-experience-on-winplusasia-reviewed/",
+    "safety": "/blog/understanding-fair-play-systems-used-on-winplusasia/"
+  }
+}
