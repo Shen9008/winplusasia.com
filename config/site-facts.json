@@ -1,0 +1,35 @@
+{
+  "_source": "Single source of truth for templates. Unconfirmed values use [TODO: ...] — do not invent.",
+  "lastReviewed": "2026-12-23",
+  "catalogue": {
+    "totalGames": "[TODO: OI-003 confirm]",
+    "slotTitles": "[TODO: OI-003 confirm]",
+    "liveTables": "[TODO: OI-003 confirm]",
+    "studios": "[TODO: OI-003 confirm]",
+    "sportsVerticals": "[TODO: OI-003 confirm]"
+  },
+  "payments": {
+    "methods": "[TODO: OI-004 — list methods by country]",
+    "minDeposit": "[TODO: OI-004]",
+    "minWithdrawal": "[TODO: OI-004]",
+    "cryptoPolicy": "[TODO: OI-004 — markets where crypto is offered]",
+    "withdrawalTypical": "[TODO: OI-005 — cite operator/help source]"
+  },
+  "bonus": {
+    "welcomeSummary": "[TODO: OI-007 — full terms on /bonus-terms]",
+    "lastChecked": "[TODO: OI-007]"
+  },
+  "licence": {
+    "number": "[TODO: OI-004 verify]",
+    "registerUrl": "https://www.gamingcuracao.com/"
+  },
+  "mobileShare": {
+    "stat": null,
+    "note": "Removed unsourced 2025 session-share percentages; reinstate only with OI-013 source + date."
+  },
+  "locale": {
+    "contentLanguage": "en",
+    "ogLocaleDefault": "en_SG",
+    "ogLocaleDecision": "[TODO: OI-014 — pick en_MY, en_SG, or en only; logged in SEO_TODO]"
+  }
+}
