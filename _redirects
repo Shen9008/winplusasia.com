@@ -26,7 +26,8 @@
 
 # Legacy ghost paths from old CMS
 /about /about-us 301
-/author/* /about-us 301
+/author/fazal-abbas /author/simone-cola/ 301
+/author/fazal-abbas/ /author/simone-cola/ 301
 
 # Content cluster 301s (Phase 6 — owner approval OI-010)
 /blog/common-winplusasia-login-problems-and-why-they-happen /blog/important-things-new-players-should-know-before-joining-winplusasia 301

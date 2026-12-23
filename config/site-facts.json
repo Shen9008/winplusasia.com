@@ -1,35 +1,64 @@
 {
-  "_source": "Single source of truth for templates. Unconfirmed values use [TODO: ...] — do not invent.",
+  "_source": "Owner-confirmed values (Dec 2026). Region-specific limits may differ — confirm in operator cashier.",
   "lastReviewed": "2026-12-23",
+  "publisher": {
+    "legalName": "Spartasoft Private Limited",
+    "siteBrand": "WinPlus Asia"
+  },
   "catalogue": {
-    "totalGames": "[TODO: OI-003 confirm]",
-    "slotTitles": "[TODO: OI-003 confirm]",
-    "liveTables": "[TODO: OI-003 confirm]",
-    "studios": "[TODO: OI-003 confirm]",
-    "sportsVerticals": "[TODO: OI-003 confirm]"
+    "totalGames": "2,800+",
+    "slotTitles": "2,100+",
+    "liveTables": "320+",
+    "studios": "60+",
+    "sportsVerticals": "40+",
+    "asOf": "2026-12-23",
+    "sourceNote": "Figures as published on winplusasia.com editorial; operator lobby may differ — confirm live."
   },
   "payments": {
-    "methods": "[TODO: OI-004 — list methods by country]",
-    "minDeposit": "[TODO: OI-004]",
-    "minWithdrawal": "[TODO: OI-004]",
-    "cryptoPolicy": "[TODO: OI-004 — markets where crypto is offered]",
-    "withdrawalTypical": "[TODO: OI-005 — cite operator/help source]"
+    "primaryMarketExample": "PH",
+    "depositLimits": {
+      "gcash": { "min": "PHP 100", "max": "PHP 50,000" },
+      "maya": { "min": "PHP 100", "max": "PHP 200,000" },
+      "grabPay": { "min": "PHP 100", "max": "PHP 50,000" },
+      "onlineBanking": { "min": "PHP 100", "max": "PHP 80,000" },
+      "usdt": { "min": "100 USDT", "max": "1,000,000 USDT" },
+      "largeBankNote": "Deposits of PHP 100,000+ via bank may require operator customer service (operator policy)."
+    },
+    "withdrawal": {
+      "typicalSpeed": "Often within 10 minutes when banking rails are available; delays possible during bank or gateway maintenance.",
+      "serviceHours": "24-hour withdrawal processing window (operator policy).",
+      "fiatMin": "PHP 100",
+      "fiatMaxPerTxn": "PHP 50,000",
+      "cryptoMin": "100 USDT",
+      "cryptoMaxPerTxn": "500,000 USDT",
+      "fees": "No operator withdrawal fees or gateway charges cited by operator help copy.",
+      "commonFailures": [
+        "Active bonus wagering turnover not completed",
+        "Incorrect payout details (GCash, Maya, GrabPay, or bank account)"
+      ]
+    },
+    "methodsSummary": "GCash, Maya, GrabPay, online banking, USDT (availability varies by country — cashier is definitive).",
+    "cryptoPolicy": "USDT supported per operator deposit/withdrawal limits; confirm eligibility for your country in the cashier."
   },
   "bonus": {
-    "welcomeSummary": "[TODO: OI-007 — full terms on /bonus-terms]",
-    "lastChecked": "[TODO: OI-007]"
+    "operatorPromotionsUrl": "https://www.wnplus88.com/promotions",
+    "guideSummary": "Welcome, reload, cashback and VIP offers change frequently — read the live promo card and linked rules on the operator site before opting in.",
+    "editorialHistoricalNote": "This guide previously cited 150% up to $600 + 100 free spins, 35× wagering, $50 min deposit, 21-day expiry — treat as stale until re-checked on the operator promotions page.",
+    "lastChecked": "2026-12-23"
   },
   "licence": {
-    "number": "[TODO: OI-004 verify]",
-    "registerUrl": "https://www.gamingcuracao.com/"
+    "number": "OGL/2024/1262/0493",
+    "regulator": "Curaçao Gaming Authority (CGA)",
+    "registerUrl": "https://www.gamingcuracao.com/",
+    "verifyNote": "Search the public CGA register for the licence number and match the legal entity named in the operator terms."
   },
   "mobileShare": {
     "stat": null,
-    "note": "Removed unsourced 2025 session-share percentages; reinstate only with OI-013 source + date."
+    "note": "No session-share chart without sourced data."
   },
   "locale": {
     "contentLanguage": "en",
     "ogLocaleDefault": "en_SG",
-    "ogLocaleDecision": "[TODO: OI-014 — pick en_MY, en_SG, or en only; logged in SEO_TODO]"
+    "ogLocaleDecision": "en_SG for regional English; no hreflang variants until translated mirrors exist."
   }
 }

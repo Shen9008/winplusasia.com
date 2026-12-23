@@ -1,0 +1,38 @@
+{
+  "_disclaimer": "Not legal advice. Spartasoft Private Limited summarises public sources for editorial caution only. Obtain qualified counsel before targeting or monetising any market.",
+  "lastReviewed": "2026-12-23",
+  "oi002Status": "Desk research only (OI-002); owner should confirm with local counsel before paid campaigns.",
+  "markets": [
+    {
+      "code": "PH",
+      "summary": "Domestic online gaming is regulated (PAGCOR). Offshore/POGO models have been restricted; payment access to gambling via e-wallets has tightened. Players should verify whether an operator is domestically licensed before depositing.",
+      "sources": ["https://law.asia/asia-online-gambling-regulation-enforcement/", "https://eastasiareports.com/p/southeast-asia-online-gambling-market"]
+    },
+    {
+      "code": "SG",
+      "summary": "Remote gambling is tightly restricted; only limited government-linked remote products are licensed. Unlicensed remote gambling can be an offence for individuals.",
+      "sources": ["https://www.expatbets.com/gambling-law/is-online-gambling-legal/"]
+    },
+    {
+      "code": "TH",
+      "summary": "Most gambling, including online casino play, is prohibited; authorities actively block gambling URLs.",
+      "sources": ["https://law.asia/asia-online-gambling-regulation-enforcement/"]
+    },
+    {
+      "code": "MY",
+      "summary": "Operating online gambling in Malaysia is prohibited; player access to foreign sites is often described as a grey area in commentary — operating/promoting remains risky.",
+      "sources": ["https://eastasiareports.com/p/southeast-asia-online-gambling-market"]
+    },
+    {
+      "code": "ID",
+      "summary": "Gambling is criminally prohibited; online gambling sites are blocked.",
+      "sources": ["https://eastasiareports.com/p/southeast-asia-online-gambling-market"]
+    },
+    {
+      "code": "VN",
+      "summary": "Gambling is heavily restricted; limited licensed forms exist and reforms are debated. Do not assume offshore casino play is lawful.",
+      "sources": ["https://www.expatbets.com/gambling-law/is-online-gambling-legal/"]
+    }
+  ],
+  "sitePolicy": "English guides describe the WinPlus product for adults who can lawfully access offshore iGaming; we do not encourage evasion of local blocks or VPN use."
+}

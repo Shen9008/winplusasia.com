@@ -3,33 +3,36 @@
     "siteRole": "independent_affiliate_guide",
     "siteName": "WinPlus Asia",
     "brandName": "WinPlus",
-    "disclaimerShort": "Independent guide — not owned or operated by the WinPlus casino operator. We may earn a commission if you visit the operator via our links.",
-    "operatorRelationship": "[TODO: OI-001 — confirm affiliate vs operator-owned]"
+    "publisherLegalName": "Spartasoft Private Limited",
+    "disclaimerShort": "Independent guide published by Spartasoft Private Limited — not owned or operated by the WinPlus casino operator. We may earn a commission if you visit the operator via our sponsored links.",
+    "operatorRelationship": "CONFIRMED: independent affiliate / editorial guide (OI-001, Dec 2026)."
   },
   "people": {
     "author": {
-      "name": "Fazal Abbas",
-      "role": "Lead reviewer",
-      "profilePath": "/author/fazal-abbas/",
-      "bio": "[TODO: OI-011 — two-sentence bio + credentials]",
-      "sameAs": []
+      "name": "Simone Cola",
+      "role": "Content Manager",
+      "organization": "iGaming.com",
+      "profilePath": "/author/simone-cola/",
+      "bio": "Simone Cola is Content Manager at iGaming.com. She edits WinPlus Asia guides, checks payment and bonus explanations against operator help pages, and enforces responsible-gambling messaging. This site is an independent affiliate guide, not the casino operator.",
+      "sameAs": ["https://igaming.com/"]
     },
     "editor": {
-      "name": "Fazal Abbas",
-      "role": "Managing editor",
-      "profilePath": "/author/fazal-abbas/",
-      "note": "Consolidated to one named person until OI-012 confirms separate editor."
+      "name": "Simone Cola",
+      "role": "Content Manager",
+      "organization": "iGaming.com",
+      "profilePath": "/author/simone-cola/",
+      "note": "Author and editor are the same person (OI-012, Dec 2026)."
     }
   },
   "affiliate": {
-    "disclosureLong": "Affiliate disclosure: winplusasia.com is an independent English-language guide. Some links go to the WinPlus operator via tracking URLs; we may earn a commission at no extra cost to you. Offers change — always confirm terms in the operator cashier. 18+ only. Gamble responsibly.",
+    "disclosureLong": "Affiliate disclosure: WinPlus Asia (winplusasia.com) is published by Spartasoft Private Limited and is an independent English-language guide about the WinPlus brand. We are not the casino operator. Some buttons and links use affiliate tracking (for example reffpa.com); we may earn a commission if you sign up or deposit, at no extra cost to you. Bonus amounts, wagering rules and payment limits change — always read the live terms on the operator site before you play. 18+ only. Gambling can be addictive; use limits and seek help if play stops being fun.",
     "linkRel": "sponsored nofollow noopener noreferrer",
     "trackingHosts": ["reffpa.com"]
   },
   "licence": {
     "displayOnlyOnHubs": ["/about-us", "/editorial-policy", "/help-center", "/bonus-terms/"],
-    "number": "[TODO: OI-004 — confirm OGL/2024/1262/0493 still current]",
+    "number": "OGL/2024/1262/0493",
     "registerUrl": "https://www.gamingcuracao.com/",
-    "verifySteps": "Search the public CGA register for the licence number; match legal entity name to the operator named in T&Cs."
+    "verifySteps": "Open the CGA public register, search OGL/2024/1262/0493, and confirm the legal entity matches the name shown in the operator's terms and conditions."
   }
 }

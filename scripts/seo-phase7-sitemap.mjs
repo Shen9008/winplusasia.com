@@ -25,7 +25,7 @@ const urls = [
   ['https://winplusasia.com/terms-conditions', 'terms-conditions.html'],
   ['https://winplusasia.com/responsible-gaming', 'responsible-gaming.html'],
   ['https://winplusasia.com/blog/', 'blog/index.html'],
-  ['https://winplusasia.com/author/fazal-abbas/', 'author/fazal-abbas/index.html'],
+  ['https://winplusasia.com/author/simone-cola/', 'author/simone-cola/index.html'],
 ];
 
 for (const d of fs.readdirSync(path.join(root, 'blog'), { withFileTypes: true })) {
